@@ -27,6 +27,167 @@
   <symbol id="HTML" width="14" height="14" fill="none" viewBox="0 0 14 14">
     <path fill="currentColor" fill-rule="evenodd" d="M10.998 11.799L12 1H1L2.001 11.8L6.493 13L10.998 11.799ZM6.49612 7.21403H8.19012L8.03012 8.93203L6.49512 9.33003V9.33093L6.49487 9.33101L4.96088 8.93301L4.86188 7.87601H3.47988L3.67288 9.95601L6.49487 10.709L6.50087 10.707V10.7065L9.31812 9.95503L9.33812 9.73103L9.66212 6.24403L9.69612 5.88903H6.49612V5.89001H4.67987L4.55288 4.53301L4.55188 4.53201H6.49612V4.53203H9.82012L9.84812 4.23403L9.91112 3.56303L9.94312 3.20703H6.49612V3.20801H3.04688L3.07888 3.56301L3.41688 7.21301H6.49612V7.21403Z" clip-rule="evenodd" />
   </symbol>
+  <symbol id="Python" width="14" height="14" viewBox="0 0 24 24" fill="none">
+  <rect x="2" y="2" width="20" height="20" rx="4" stroke="currentColor" stroke-width="2"/>
+  <path d="M8 17V7h5a3 3 0 010 6H8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M13 13l3 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+
+  <symbol id="Java" width="14" height="14" viewBox="0 0 24 24" fill="none">
+    <rect x="2" y="2" width="20" height="20" rx="4" stroke="currentColor" stroke-width="2"/>
+    <path d="M9 7h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    <path d="M12 7v8a3 3 0 01-3 3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+
+  <symbol id="C" width="14" height="14" viewBox="0 0 24 24" fill="none">
+    <path d="M17 7a7 7 0 100 10" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+
+  <symbol id="C++" width="14" height="14" viewBox="0 0 24 24" fill="none">
+    <path d="M12 7a7 7 0 100 10" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M16.5 10v4M14.5 12h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M20.5 10v4M18.5 12h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+  </symbol>
+
+  <symbol id="C#" width="14" height="14" viewBox="0 0 24 24" fill="none">
+    <path d="M11 7a7 7 0 100 10" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M16 9v6M19 9v6M14.5 11h6M14.5 13h6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+  </symbol>
+
+  <symbol id="Ocaml" width="14" height="14" viewBox="0 0 24 24" fill="none">
+    <ellipse cx="12" cy="12" rx="8" ry="5.5" stroke="currentColor" stroke-width="2"/>
+    <path d="M8 12c0-2 1.8-3.5 4-3.5s4 1.5 4 3.5-1.8 3.5-4 3.5-4-1.5-4-3.5z" stroke="currentColor" stroke-width="1.5"/>
+  </symbol>
+
+  <symbol id="Bash" width="14" height="14" viewBox="0 0 24 24" fill="none">
+    <rect x="3" y="4" width="18" height="16" rx="2.5" stroke="currentColor" stroke-width="2"/>
+    <path d="M7 9l3 3-3 3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M12.5 15H17" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+
+  <symbol id="Git" width="14" height="14" viewBox="0 0 24 24" fill="none">
+    <path d="M12 4l8 8-8 8-8-8 8-8z" stroke="currentColor" stroke-width="2"/>
+    <circle cx="9" cy="9" r="1.4" fill="currentColor"/>
+    <circle cx="15" cy="15" r="1.4" fill="currentColor"/>
+    <circle cx="15" cy="9" r="1.4" fill="currentColor"/>
+    <path d="M10.2 9h3.4v4.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+
+  <symbol id="CSS" width="14" height="14" viewBox="0 0 24 24" fill="none">
+    <path d="M6 4h12l-1 13-5 3-5-3L6 4z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M9 9h6M9.5 12h5M10 15h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+
+  <symbol id="SASS" width="14" height="14" viewBox="0 0 24 24" fill="none">
+    <path d="M16 8c0-2-2-3-4-3-3 0-6 2-6 5 0 4 7 2 7 5 0 1-1 2-3 2-1.5 0-3-.6-4-1.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M15 15c1.5.3 3-1 3-2.5 0-1.2-.8-2-2-2.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+
+  <symbol id="Express" width="14" height="14" viewBox="0 0 24 24" fill="none">
+    <path d="M6 8h10M6 12h8M6 16h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    <path d="M17 9l3 3-3 3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+
+  <symbol id="Svelte" width="14" height="14" viewBox="0 0 24 24" fill="none">
+    <path d="M16 7c-1-1.2-2.5-2-4.5-2-3 0-5 1.8-5 4 0 5 8 3.2 8 6 0 1.1-1 2-2.8 2-1.7 0-3.1-.7-4.2-1.8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M17 9c0-1 .7-1.8 1.6-1.8.9 0 1.4.6 1.4 1.4 0 .8-.6 1.4-1.6 1.9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+  </symbol>
+
+  <symbol id="Tailwind" width="14" height="14" viewBox="0 0 24 24" fill="none">
+    <path d="M7 10c1.2-2 2.6-3 4.2-3 2.4 0 3 1.8 4.2 2.6.9.6 2 .7 3.6.2-1.2 2-2.6 3-4.2 3-2.4 0-3-1.8-4.2-2.6-.9-.6-2-.7-3.6-.2z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M5 15c1.2-2 2.6-3 4.2-3 2.4 0 3 1.8 4.2 2.6.9.6 2 .7 3.6.2-1.2 2-2.6 3-4.2 3-2.4 0-3-1.8-4.2-2.6-.9-.6-2-.7-3.6-.2z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+
+  <symbol id="Bootstrap" width="14" height="14" viewBox="0 0 24 24" fill="none">
+    <rect x="4" y="4" width="16" height="16" rx="3" stroke="currentColor" stroke-width="2"/>
+    <path d="M9 8h4a2.5 2.5 0 010 5H9V8zm0 5h4.5a2.5 2.5 0 010 5H9v-5z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+  </symbol>
+
+  <symbol id="Node" width="14" height="14" viewBox="0 0 24 24" fill="none">
+    <path d="M12 3l7 4v10l-7 4-7-4V7l7-4z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M9 15V9l6 6V9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+
+  <symbol id="PostgreSQL" width="14" height="14" viewBox="0 0 24 24" fill="none">
+    <path d="M9 17V8.5C9 6.5 10.5 5 12.5 5c2.8 0 4.5 2.1 4.5 5.3 0 3.5-1.8 5.7-4.7 5.7-.7 0-1.4-.1-2-.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M12 13h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+
+  <symbol id="MongoDB" width="14" height="14" viewBox="0 0 24 24" fill="none">
+    <path d="M12 4c2 2.5 3 5 3 8.2 0 3.6-1.2 6-3 7.8-1.8-1.8-3-4.2-3-7.8C9 9 10 6.5 12 4z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M12 6v12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+
+  <symbol id="Linux" width="14" height="14" viewBox="0 0 24 24" fill="none">
+    <path d="M12 5c2 0 3.5 1.8 3.5 4v2.5c1.3.8 2.5 2.2 2.5 4 0 2.5-2.2 4.5-6 4.5s-6-2-6-4.5c0-1.8 1.2-3.2 2.5-4V9c0-2.2 1.5-4 3.5-4z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+    <circle cx="10" cy="10" r="0.8" fill="currentColor"/>
+    <circle cx="14" cy="10" r="0.8" fill="currentColor"/>
+    <path d="M10.5 13.5h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+  </symbol>
+
+  <symbol id="Embedded Linux" width="14" height="14" viewBox="0 0 24 24" fill="none">
+    <rect x="3" y="5" width="18" height="12" rx="2" stroke="currentColor" stroke-width="2"/>
+    <path d="M7 19h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    <path d="M9 11h6M12 8v6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+  </symbol>
+
+  <symbol id="GDB" width="14" height="14" viewBox="0 0 24 24" fill="none">
+    <rect x="3" y="4" width="18" height="16" rx="3" stroke="currentColor" stroke-width="2"/>
+    <circle cx="9" cy="12" r="2.5" stroke="currentColor" stroke-width="2"/>
+    <path d="M10.5 12H13M15 8v8M18 9c1.2 0 2 .8 2 2s-.8 2-2 2h-1.5V9H18z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+
+  <symbol id="openCV" width="14" height="14" viewBox="0 0 24 24" fill="none">
+    <circle cx="12" cy="12" r="2.2" fill="currentColor"/>
+    <path d="M12 5l4 2.3v4.4L12 14l-4-2.3V7.3L12 5z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M8 11.7L5.2 16M16 11.7L18.8 16M12 14v5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+
+  <symbol id="YOLO" width="14" height="14" viewBox="0 0 24 24" fill="none">
+    <path d="M6 7l3 5v5M18 7l-3 5v5M9 12h6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="12" cy="9" r="1.2" fill="currentColor"/>
+  </symbol>
+
+  <symbol id="TensorFlow" width="14" height="14" viewBox="0 0 24 24" fill="none">
+    <path d="M5 7h14M9 7v10M15 7v4M9 12h6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+
+  <symbol id="TFlite" width="14" height="14" viewBox="0 0 24 24" fill="none">
+    <path d="M6 7h12M12 7v10M9 12h6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M17 16h2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+
+  <symbol id="CVAT" width="14" height="14" viewBox="0 0 24 24" fill="none">
+    <rect x="4" y="5" width="16" height="14" rx="2" stroke="currentColor" stroke-width="2"/>
+    <path d="M8 12h8M12 8v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+  </symbol>
+
+  <symbol id="Unity" width="14" height="14" viewBox="0 0 24 24" fill="none">
+    <path d="M12 4l6 3.5v7L12 18l-6-3.5v-7L12 4z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M12 4v7M18 7.5l-6 3.5M6 7.5l6 3.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+  </symbol>
+
+  <symbol id="Pandas" width="14" height="14" viewBox="0 0 24 24" fill="none">
+    <rect x="7" y="5" width="3" height="6" fill="currentColor"/>
+    <rect x="11" y="8" width="3" height="11" fill="currentColor"/>
+    <rect x="15" y="5" width="3" height="6" fill="currentColor"/>
+    <rect x="7" y="13" width="3" height="6" fill="currentColor" opacity=".7"/>
+  </symbol>
+
+  <symbol id="Rest API" width="14" height="14" viewBox="0 0 24 24" fill="none">
+    <rect x="3" y="5" width="18" height="14" rx="3" stroke="currentColor" stroke-width="2"/>
+    <path d="M7 10h10M7 14h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+
+  <symbol id="Figma" width="14" height="14" viewBox="0 0 24 24" fill="none">
+    <path d="M12 4H9a3 3 0 100 6h3V4zM12 10H9a3 3 0 100 6h3v-6zM12 16a3 3 0 106 0v-3h-6v3zM12 10h3a3 3 0 100-6h-3v6zM12 10a3 3 0 100 6 3 3 0 000-6z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+  </symbol>
+
+  <symbol id="ARM Assembly" width="14" height="14" viewBox="0 0 24 24" fill="none">
+    <rect x="4" y="6" width="16" height="12" rx="2" stroke="currentColor" stroke-width="2"/>
+    <path d="M8 10h8M8 14h5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    <path d="M16.5 8.5l2 2-2 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
   <svg id="SvelteKit" width="14" height="14" viewBox="0 0 14 14" fill="none" >
     <path fill="currentColor" d="M6.38867 0.902466C8.16323 -0.230228 10.6173 0.298163 11.8633 2.0802C12.4598 2.91842 12.6939 3.95306 12.5127 4.96497C12.4296 5.44065 12.2408 5.89415 11.9766 6.30188C12.3692 7.04188 12.4977 7.89485 12.3467 8.7179C12.1654 9.70714 11.5838 10.5753 10.7305 11.1115L7.6123 13.0978C5.83782 14.2304 3.37622 13.7019 2.1377 11.92C1.54119 11.097 1.30716 10.0549 1.48828 9.04309C1.57135 8.56735 1.76011 8.11396 2.02441 7.70618C1.63174 6.96613 1.50327 6.1123 1.6543 5.28918C1.8356 4.30023 2.4165 3.42418 3.26953 2.89563L6.38867 0.902466ZM10.5811 2.89563C9.99209 2.04238 8.92713 1.64975 7.92285 1.90637C7.69631 1.96678 7.48442 2.05729 7.28809 2.18567L4.16992 4.172C3.65642 4.49671 3.30103 5.01781 3.19531 5.61438C3.08965 6.21833 3.22563 6.84485 3.58789 7.35071C4.17691 8.20403 5.24174 8.59672 6.24609 8.33997C6.47263 8.27955 6.68453 8.18904 6.88086 8.06067L8.07324 7.29797C8.13365 7.26022 8.19473 7.23007 8.2627 7.21497C8.56465 7.13961 8.88886 7.25326 9.0625 7.50989C9.16815 7.66082 9.21369 7.84926 9.18359 8.0304C9.1534 8.21153 9.04808 8.37069 8.88965 8.46887L5.77051 10.4552C5.71023 10.4929 5.64983 10.5231 5.58203 10.5382C5.27997 10.6137 4.95493 10.5 4.78125 10.2433C4.70762 10.1413 4.66331 10.0225 4.65234 9.90247V9.66907C4.64331 9.66408 4.54688 9.63196 4.54688 9.63196C4.10898 9.49605 3.69417 9.29143 3.32422 9.01965L3.16504 8.89954L3.10449 9.0802C3.07429 9.17837 3.05195 9.27695 3.0293 9.37512C2.92365 9.97909 3.05956 10.6056 3.42188 11.1115C4.01089 11.9648 5.07573 12.3575 6.08008 12.1007C6.30658 12.0403 6.51854 11.9498 6.71484 11.8214L9.83301 9.83606C10.3464 9.51141 10.7018 8.99009 10.8076 8.39368C10.9133 7.78963 10.7774 7.16229 10.415 6.65637C9.82609 5.80315 8.76108 5.41054 7.75684 5.66711C7.53029 5.72753 7.31841 5.81804 7.12207 5.94641L5.92871 6.70129C5.86834 6.73902 5.80814 6.76919 5.74023 6.7843C5.43817 6.85982 5.11314 6.74711 4.93945 6.49036C4.83377 6.33934 4.78914 6.15008 4.81934 5.96887C4.84961 5.78791 4.95498 5.62977 5.11328 5.53918L8.23242 3.55286C8.29276 3.51515 8.35303 3.48496 8.4209 3.46985C8.7229 3.39435 9.04797 3.50715 9.22168 3.76379C9.29521 3.86561 9.33857 3.98477 9.34961 4.10461V4.33801C9.34511 4.33886 9.4482 4.3738 9.45508 4.3761C9.893 4.51201 10.3087 4.71563 10.6787 4.98743L10.8379 5.10852L10.8975 4.92688C10.9276 4.82883 10.951 4.73099 10.9736 4.63293C11.0793 4.02884 10.9435 3.40157 10.5811 2.89563Z" />
   </svg>

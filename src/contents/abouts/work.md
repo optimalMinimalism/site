@@ -1,34 +1,38 @@
 ---
 title: 'work.ts'
-description: "I'm Wisnu Wicaksono, a Full-Stack Developer currently working fulltime at MSIG Life. Based in Jakarta, Indonesia, I specialize in building engaging user interfaces using React, Next.js, and TypeScript. With a strong foundation in frontend technologies and a passion for clean, efficient code, I combine Tailwind CSS with modern JavaScript frameworks to create exceptional web experiences. When I'm not crafting responsive websites, you can find me exploring Linux (Arch btw), playing video games, or enjoying a good movie!"
+description: "I'm Filipe Bertolucci, a Software Engineer focused on embedded systems, embedded Linux, and full-stack development. Based in Pisa, Italy, I build practical, efficient software across low-level systems and modern web applications, with growing experience in AI automation and computer vision."
 ---
 
 ```ts
-const PROFESSION = 'Full-Stack Developer';
-const LOCATION = 'Jakarta, Indonesia';
+const PROFESSION = 'Software Engineer, Embedded Systems and Full-Stack';
+const LOCATION = 'Pisa,Italy';
 
 // Employers
 const employers = [
-	{ name: 'MSIG Life', role: 'Frontend Developer', type: 'Full-time' },
-	{ name: 'Selego', role: 'Frontend Developer', type: 'Part-time' },
-	{ name: 'Upwork', role: 'Frontend Developer', type: 'Freelance' },
-	{ name: 'Falah Inovasi Teknologi', role: 'Frontend Developer', type: 'Previous' }
+	{ name: 'Defence Tech for Ukraine', role: 'Ebedded Systems Software Egineer', type: 'Part-time Volunteer' },
+	{ name: 'Outlier', role: 'JS/TS/Python developer for developing Artificial Intelligence', type: 'Freelance' },
+	{ name: 'EarthMates', role: 'Frontend Developer', type: 'Full-time (Previous)' }
 ];
 
 // Top Skills
 const skills = {
-	languages: ['TypeScript', 'Go', 'Java'],
+	languages: ['C/C++','C#','TypeScript', 'Python', 'Java', 'Ocaml', 'ARM Assembly', 'Bash', 'Git', 'HTML' 'CSS/SASS'],
 	frameworks: [
 		'React',
+		'Express.js',
+		'Svelte',
 		'Next.js',
 		'Tailwind CSS',
+		'Bootstrap',
 		'Node.js',
-		'Laravel' // still learning this...
 	],
 	databases: ['PostgreSQL', 'MongoDB'],
-	tools: ['Figma', 'Version Control', 'GraphQL', 'Rest API', 'TRPC']
+	tools: ['GDB', 'openCV', 'YOLO', 'TensorFlow/TFlite', 'CVAT', 'Ollama', 'Unity', 'Pandas', 'Rest API', 'Figma'],
+	OS: ['Linux', 'Embedded Linux'],
+	workFrameworks: ['Agile','Rapid prototyping'],
+	paradigms: ['Functional', 'imperative', 'OOP']
 };
 
 // Fun Facts
-const interests = ['Programming', 'Memes', 'Video Games', 'Music', 'Movies'];
+const interests = ['Programming', 'Memes', 'Music', 'BJJ competition'];
 ```

@@ -7,6 +7,13 @@
 	import Header from '$lib/components/layout/header/header.svelte';
 	import Navbar from '$lib/components/layout/navbar/navbar.svelte';
 
+	import { onMount } from 'svelte';
+	import { lang } from '$lib/i18n';
+
+	onMount(() => {
+		lang.init();
+	});
+
 	let { children } = $props();
 
 	let dragging = $state(false);

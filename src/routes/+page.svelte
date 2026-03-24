@@ -1,26 +1,44 @@
 <script lang="ts">
 	import Metadata from '$lib/components/metadata.svelte';
+
+	const desktopBanner = `███████╗██╗██╗     ██╗██████╗ ███████╗    ██████╗ ███████╗██████╗ ████████╗ ██████╗ ██╗     ██╗   ██╗ ██████╗ ██████╗██╗
+██╔════╝██║██║     ██║██╔══██╗██╔════╝    ██╔══██╗██╔════╝██╔══██╗╚══██╔══╝██╔═══██╗██║     ██║   ██║██╔════╝██╔════╝██║
+█████╗  ██║██║     ██║██████╔╝█████╗      ██████╔╝█████╗  ██████╔╝   ██║   ██║   ██║██║     ██║   ██║██║     ██║     ██║
+██╔══╝  ██║██║     ██║██╔═══╝ ██╔══╝      ██╔══██╗██╔══╝  ██╔══██╗   ██║   ██║   ██║██║     ██║   ██║██║     ██║     ██║
+██║     ██║███████╗██║██║     ███████╗    ██████╔╝███████╗██║  ██║   ██║   ╚██████╔╝███████╗╚██████╔╝╚██████╗╚██████╗██║
+╚═╝     ╚═╝╚══════╝╚═╝╚═╝     ╚══════╝    ╚═════╝ ╚══════╝╚═╝  ╚═╝   ╚═╝    ╚═════╝ ╚══════╝ ╚═════╝  ╚═════╝ ╚═════╝╚═╝`;
+
+	const mobileBanner = `FILIPE
+BERTOLUCCI`;
 </script>
 
 <Metadata
-	title="Wiscaksono"
-	description="Get to know me, Wisnu Wicaksono, through this website! I'm a passionate frontend developer and electrical engineering student, and I've poured my skills and creativity into building this site with Next.js and Tailwind CSS. Explore my interactive projects, clean portfolio, and a glimpse into my technical expertise. If you're seeking a talented developer for your next project or simply looking for inspiration, feel free to get in touch!"
+	title="Filipe Bertolucci"
+	description="Get to know me, Filipe Bertolucci, through this website! I care about building software that is simple, useful, and efficient.
+    My work spans full-stack web development, and I’m currently exploring
+    embedded Linux, embedded systems, and AI automation through an
+    optimal functionalism mindset. Let’s connect and build something great together!"
 />
 
 <section class="flex grow flex-col items-center justify-center space-y-2.5 md:space-y-5">
-	<code class="block text-[2dvw] leading-[0.9] -tracking-widest whitespace-pre-wrap lg:text-[1.4dvh]">
-		{`___ __ _______________________________________________________________
-7  V  V  77  77     77     77  _  77  7  77     77     77     77     7
-|  |  |  ||  ||  ___!|  ___!|  _  ||   __!|  ___!|  7  ||  _  ||  7  |
-|  !  !  ||  |!__   7|  7___|  7  ||     |!__   7|  |  ||  7  ||  |  |
-|        ||  |7     ||     7|  |  ||  7  |7     ||  !  ||  |  ||  !  |
-!________!!__!!_____!!_____!!__!__!!__!__!!_____!!_____!!__!__!!_____!`}
-	</code>
+	<div class="block sm:hidden">
+		<pre
+			class="text-center text-6xl leading-[0.9] font-bold tracking-tight text-white"
+			style="font-family: 'VT323', 'Press Start 2P', 'Perfect DOS VGA 437', 'Courier New', monospace;">
+{mobileBanner}
+  </pre>
+	</div>
 
-	<p class="sr-only">Wisnu Wicaksono</p>
+	<div class="hidden w-full overflow-x-auto sm:block">
+		<pre class="mx-auto w-max font-mono text-[8px] leading-[0.82] sm:text-[10px] md:text-[12px]">
+{desktopBanner}
+  </pre>
+	</div>
+
+	<p class="sr-only">Filipe Bertolucci</p>
 
 	<div class="text-center">
-		<p>Self taught web developer</p>
-		<p>love to learn new things and I&apos;m always looking for new challenges to solve :)</p>
+		<p><strong>Software Engineer</strong></p>
+		<p>I build clean, functional software — from full-stack web apps to embedded systems and AI automation.</p>
 	</div>
 </section>

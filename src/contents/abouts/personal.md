@@ -4,15 +4,15 @@ description: Hello, I'm Wisnu Wicaksono, based in Jakarta, Indonesia. I enjoy pr
 ---
 
 ```ts
-const NAME = 'Wisnu Wicaksono';
+const NAME = 'Filipe Bertolucci';
 
-let location = 'Jakarta, Indonesia';
+let location = 'Pisa, Italia';
 
 let hobbies = [
 	'Programming',
-	'Gaming',
+	'Reading',
 	'Eating',
-	'Basketball'
+	'Brazilian Jiu Jitsu'
 	// 'Sleeping'
 ];
 ```
