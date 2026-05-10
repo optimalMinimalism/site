@@ -1,6 +1,6 @@
 import { github } from '$lib/server/oauth';
-import { createUser, getUserFromGitHubId } from '$lib/server/db/user';
-import { createSession, generateSessionToken, setSessionTokenCookie } from '$lib/server/db/session';
+// import { createUser, getUserFromGitHubId } from '$lib/server/db/user';
+// import { createSession, generateSessionToken, setSessionTokenCookie } from '$lib/server/db/session';
 
 import type { OAuth2Tokens } from 'arctic';
 import type { RequestEvent } from './$types';
@@ -8,46 +8,8 @@ import type { RequestEvent } from './$types';
 const GITHUB_USER_API_URL = 'https://api.github.com/user';
 
 export async function GET(event: RequestEvent): Promise<Response> {
-	const code = event.url.searchParams.get('code');
-	const state = event.url.searchParams.get('state');
-	const storedState = event.cookies.get('github_oauth_state') ?? null;
-
-	// 1. Validate state and code
-	if (!storedState || !code || !state) return createErrorResponse('Invalid request parameters.');
-	if (storedState !== state) return createErrorResponse('Invalid state parameter.');
-
-	// 2. Validate authorization code with GitHub
-	let tokens: OAuth2Tokens;
-
-	try {
-		tokens = await github.validateAuthorizationCode(code);
-	} catch (e) {
-		console.error('Failed to validate GitHub authorization code:', e);
-		return createErrorResponse('Failed to validate authorization code.');
-	}
-
-	const githubAccessToken = tokens.accessToken();
-
-	// 3. Fetch GitHub user data
-	const githubUserData = await fetchGitHubApi<{ id: number; login: string }>(GITHUB_USER_API_URL, githubAccessToken);
-	if (!githubUserData) return createErrorResponse('Failed to fetch GitHub user data.');
-
-	const githubUserId = githubUserData.id;
-	const username = githubUserData.login;
-
-	// 4. Check if user exists
-	const existingUser = await getUserFromGitHubId(githubUserId);
-
-	// 5. Existing user: Log them in
-	if (existingUser) return await handleSuccessfulLogin(event, existingUser.id);
-
-	try {
-		const newUser = await createUser(githubUserId, username);
-		return await handleSuccessfulLogin(event, newUser.id);
-	} catch (error) {
-		console.error('Failed to create user:', error);
-		return createErrorResponse('Failed to create user account.', 500);
-	}
+	// Database is not configured, auth endpoint is disabled
+	return createErrorResponse('Authentication is not available. Database is not configured.', 503);
 }
 
 /**

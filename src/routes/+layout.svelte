@@ -106,7 +106,13 @@
 	.container-shadow {
 		animation: animate-wave-shadow 8s ease-in-out infinite;
 		mask-image: radial-gradient(ellipse 120% 110% at 50% 50%, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0.95) 70%, rgba(0, 0, 0, 0.7) 85%, rgba(0, 0, 0, 0) 100%);
-		-webkit-mask-image: radial-gradient(ellipse 120% 110% at 50% 50%, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0.95) 70%, rgba(0, 0, 0, 0.7) 85%, rgba(0, 0, 0, 0) 100%);
+		-webkit-mask-image: radial-gradient(
+			ellipse 120% 110% at 50% 50%,
+			rgba(0, 0, 0, 1) 0%,
+			rgba(0, 0, 0, 0.95) 70%,
+			rgba(0, 0, 0, 0.7) 85%,
+			rgba(0, 0, 0, 0) 100%
+		);
 	}
 
 	@keyframes animate-wave-shadow {

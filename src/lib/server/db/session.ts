@@ -1,13 +1,13 @@
-import { eq } from 'drizzle-orm';
+// import { eq } from 'drizzle-orm';
 
-import { db } from './';
-import * as table from './schema';
+// import { db } from './';
+// import * as table from './schema';
 
-import type { RequestEvent } from '@sveltejs/kit';
+// import type { RequestEvent } from '@sveltejs/kit';
 
-const EXPIRATION_TIME = 1000 * 60 * 60 * 24 * 30; // 30 days
-const REFRESH_INTERVAL = 1000 * 60 * 60 * 24 * 15; // 15 days
-const BASE32_ALPHABET = 'abcdefghijklmnopqrstuvwxyz234567';
+// const EXPIRATION_TIME = 1000 * 60 * 60 * 24 * 30; // 30 days
+// const REFRESH_INTERVAL = 1000 * 60 * 60 * 24 * 15; // 15 days
+// const BASE32_ALPHABET = 'abcdefghijklmnopqrstuvwxyz234567';
 
 /**
  * Validates a session token.

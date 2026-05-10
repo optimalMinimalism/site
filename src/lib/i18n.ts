@@ -1,6 +1,6 @@
 import { writable, get } from 'svelte/store';
 
-export type Lang = 'en' | 'it';
+export type Lang = 'en' | 'it' | 'pt-br' | 'uk' | 'de' | 'nl' | 'sv';
 
 const defaultLang: Lang = 'en';
 
@@ -22,8 +22,55 @@ const translations = {
 		role: 'Software Engineer & Systems Builder',
 		intro: 'Costruisco software guidato da un approccio semplice, efficiente e orientato allo scopo.',
 		switch: 'EN'
+	},
+	'pt-br': {
+		home: 'início',
+		about: 'sobre',
+		projects: 'projetos',
+		articles: 'artigos',
+		role: 'Software Engineer & Systems Builder',
+		intro: 'Construo software guiado por funcionalismo ótimo: simples, eficiente e orientado para o propósito.',
+		switch: 'EN'
+	},
+	uk: {
+		home: 'головна',
+		about: 'про мене',
+		projects: 'проекти',
+		articles: 'статті',
+		role: 'Software Engineer & Systems Builder',
+		intro: 'Я створюю програмне забезпечення, керуючись оптимальним функціоналізмом: просто, ефективно та цілеспрямовано.',
+		switch: 'EN'
+	},
+	de: {
+		home: 'startseite',
+		about: 'über mich',
+		projects: 'projekte',
+		articles: 'artikel',
+		role: 'Software Engineer & Systems Builder',
+		intro: 'Ich entwickle Software, die sich am optimalen Funktionalismus orientiert: einfach, effizient und zweckmäßig.',
+		switch: 'EN'
+	},
+	nl: {
+		home: 'thuis',
+		about: 'over mij',
+		projects: 'projecten',
+		articles: 'artikelen',
+		role: 'Software Engineer & Systems Builder',
+		intro: 'Ik bouw software geleid door optimaal functionalisme: eenvoudig, efficiënt en doelgericht.',
+		switch: 'EN'
+	},
+	sv: {
+		home: 'hem',
+		about: 'om mig',
+		projects: 'projekt',
+		articles: 'artiklar',
+		role: 'Software Engineer & Systems Builder',
+		intro: 'Jag bygger mjukvara styrd av optimal funktionalism: enkel, effektiv och ändamålsenlig.',
+		switch: 'EN'
 	}
 } satisfies Record<Lang, Record<string, string>>;
+
+const langOrder: Lang[] = ['en', 'it', 'pt-br', 'uk', 'de', 'nl', 'sv'];
 
 function createLangStore() {
 	const { subscribe, set } = writable<Lang>(defaultLang);
@@ -41,7 +88,9 @@ function createLangStore() {
 		},
 		toggle: () => {
 			const current = get(lang);
-			const next: Lang = current === 'en' ? 'it' : 'en';
+			const currentIndex = langOrder.indexOf(current);
+			const nextIndex = (currentIndex + 1) % langOrder.length;
+			const next = langOrder[nextIndex];
 			localStorage.setItem('lang', next);
 			set(next);
 		}
