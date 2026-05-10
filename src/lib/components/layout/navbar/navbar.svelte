@@ -62,7 +62,7 @@
 			main
 			<!-- </a> -->
 		</div>
-		<p>-- VIEW --</p>
+		<p>-- GitHub --</p>
 	</div>
 	<div class="flex items-center justify-between gap-20 overflow-x-auto px-2 py-3 leading-none lg:px-0 lg:py-0">
 		<ul class="flex items-center">
@@ -73,7 +73,7 @@
 				<li class="shrink-0">
 					<a
 						{href}
-						onclick={() => trigger()}
+						onmousedown={() => trigger()}
 						data-sveltekit-preload-code="eager"
 						data-sveltekit-preload-data
 						data-active={isOnCurrentPath}

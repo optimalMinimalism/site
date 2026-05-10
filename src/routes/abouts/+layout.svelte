@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { resolve } from '$app/paths';
 	import { page } from '$app/state';
 	import { onDestroy } from 'svelte';
 	import { createWebHaptics } from 'web-haptics/svelte';
@@ -19,7 +20,6 @@
 		color: string;
 	};
 
-	// placeholder values — change these to your real project language percentages
 	const languages: Lang[] = [
 		{ name: 'TypeScript', value: 42, color: '#7CFFB2' },
 		{ name: 'Svelte', value: 24, color: '#4ADE80' },
@@ -59,7 +59,6 @@
 <section class="flex-1 grow overflow-y-auto bg-[#050505] px-3 py-3 lg:px-4">
 	<div class="mx-auto max-w-7xl">
 		<div class="overflow-hidden rounded-2xl border border-[#9fef0030] bg-black shadow-[0_0_0_1px_rgba(159,239,0,0.04),0_0_30px_rgba(159,239,0,0.03)]">
-			<!-- terminal top bar -->
 			<div class="border-b border-[#9fef0020] bg-[#0a0a0a] px-4 py-3">
 				<div class="flex items-center justify-between gap-4">
 					<div class="flex items-center gap-2">
@@ -72,9 +71,7 @@
 				</div>
 			</div>
 
-			<!-- top about block -->
 			<div class="grid gap-5 border-b border-[#9fef0018] p-4 lg:grid-cols-[1.15fr_0.85fr]">
-				<!-- about text -->
 				<div class="rounded-xl border border-[#9fef0020] bg-[#050505] p-4">
 					<div class="mb-4 flex items-center gap-2 font-mono text-sm text-[#7CFFB2]">
 						<span class="text-[#9fef00]">$</span>
@@ -82,7 +79,7 @@
 					</div>
 
 					<div class="space-y-2 font-mono text-sm leading-7 text-[#d8ffd8]/88">
-						{#each aboutLines as line}
+						{#each aboutLines as line, i (`${line}-${i}`)}
 							<p class={line.startsWith('>') ? 'text-[#7CFFB2]' : 'text-[#d8ffd8]/88'}>
 								{line || '\u00A0'}
 							</p>
@@ -90,7 +87,6 @@
 					</div>
 				</div>
 
-				<!-- pie chart -->
 				<div class="rounded-xl border border-[#9fef0020] bg-[#050505] p-4">
 					<div class="mb-5 flex items-center gap-2 font-mono text-sm text-[#7CFFB2]">
 						<span class="text-[#9fef00]">$</span>
@@ -114,7 +110,7 @@
 						</div>
 
 						<div class="w-full space-y-3 font-mono text-sm">
-							{#each languages as lang}
+							{#each languages as lang (lang.name)}
 								<div class="grid grid-cols-[auto_1fr_auto] items-center gap-3">
 									<span class="h-3 w-3 rounded-[2px] border border-white/10" style={`background:${lang.color}`}></span>
 
@@ -130,12 +126,11 @@
 				</div>
 			</div>
 
-			<!-- nav tabs -->
 			<nav class="sticky top-0 z-40 flex items-center overflow-x-auto border-b border-[#9fef0018] bg-[#0a0a0a] select-none">
-				{#each data.posts as post, i (i)}
+				{#each data.posts as post (post.slug)}
 					<a
 						onclick={() => trigger()}
-						href={`/abouts/${post.slug}`}
+						href={resolve(`/abouts/${post.slug}`)}
 						class="flex shrink-0 items-center gap-1.5 border-r border-[#9fef0015] px-3 py-2 font-mono text-sm leading-none text-[#9fef00aa] transition-all hover:bg-[#101810] hover:text-[#d8ffd8] data-[active=true]:bg-[#b7ffda] data-[active=true]:text-[#081008]"
 						data-active={page.params.slug === post.slug}
 						data-umami-event="about-tab"
@@ -147,7 +142,6 @@
 				{/each}
 			</nav>
 
-			<!-- markdown content / children -->
 			<div class="p-4">
 				<div class="rounded-xl border border-[#9fef0018] bg-[#050505] p-4">
 					{@render children()}

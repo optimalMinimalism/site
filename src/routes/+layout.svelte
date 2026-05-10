@@ -1,9 +1,9 @@
 <script lang="ts">
 	import { MediaQuery } from 'svelte/reactivity';
-	import { PUBLIC_UMAMI_TRACKING_ID } from '$env/static/public';
+	// import { PUBLIC_UMAMI_TRACKING_ID } from '$env/static/public';
 
 	import '../app.css';
-	import { dev } from '$app/environment';
+	// import { dev } from '$app/environment';
 	import Header from '$lib/components/layout/header/header.svelte';
 	import Navbar from '$lib/components/layout/navbar/navbar.svelte';
 
@@ -67,15 +67,15 @@
 </script>
 
 <svelte:head>
-	{#if !dev}
+	<!-- {#if !dev}
 		<script defer src="https://umami.wiscaksono.com/script.js" data-website-id={PUBLIC_UMAMI_TRACKING_ID}></script>
-	{/if}
+	{/if} -->
 </svelte:head>
 
 <main
 	bind:this={containerElement}
 	data-fullscreen={isFullscreen || isMobile}
-	class="from-ash-800 to-ash-700 z-10 flex h-dvh w-dvw flex-col overflow-hidden rounded-xl bg-linear-to-tr data-[fullscreen=true]:rounded-none lg:h-[75dvh] lg:w-[70dvw]"
+	class="from-ash-950 to-ash-950 z-10 flex h-dvh w-dvw flex-col overflow-hidden bg-linear-to-tr data-[fullscreen=true]:rounded-none lg:h-[75dvh] lg:w-[70dvw]"
 	class:container-shadow={!isFullscreen || !isMobile}
 	style:transform="translate({position.x}px, {position.y}px)"
 	style:transition={dragging ? 'none' : 'all 0.2s ease-out'}
@@ -105,45 +105,35 @@
 
 	.container-shadow {
 		animation: animate-wave-shadow 8s ease-in-out infinite;
+		mask-image: radial-gradient(ellipse 120% 110% at 50% 50%, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0.95) 70%, rgba(0, 0, 0, 0.7) 85%, rgba(0, 0, 0, 0) 100%);
+		-webkit-mask-image: radial-gradient(ellipse 120% 110% at 50% 50%, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0.95) 70%, rgba(0, 0, 0, 0.7) 85%, rgba(0, 0, 0, 0) 100%);
 	}
 
 	@keyframes animate-wave-shadow {
 		0%,
 		100% {
 			box-shadow:
-				0px 0px 0px 1px rgba(165, 165, 165, 0.04),
-				-9px 9px 9px -0.5px rgba(0, 0, 0, 0.04),
-				-18px 18px 18px -1.5px rgba(0, 0, 0, 0.08),
-				-37px 37px 37px -3px rgba(0, 0, 0, 0.16),
-				-75px 75px 75px -6px rgba(0, 0, 0, 0.24),
-				-150px 150px 150px -12px rgba(0, 0, 0, 0.48);
+				0px 0px 40px 0px rgba(0, 0, 0, 0.6),
+				0px 0px 80px 20px rgba(0, 0, 0, 0.5),
+				0px 0px 150px 40px rgba(0, 0, 0, 0.4);
 		}
 		25% {
 			box-shadow:
-				0px 0px 0px 1px rgba(165, 165, 165, 0.04),
-				-7px 11px 9px -0.5px rgba(0, 0, 0, 0.04),
-				-14px 22px 18px -1.5px rgba(0, 0, 0, 0.08),
-				-29px 45px 37px -3px rgba(0, 0, 0, 0.16),
-				-59px 91px 75px -6px rgba(0, 0, 0, 0.24),
-				-118px 182px 150px -12px rgba(0, 0, 0, 0.48);
+				0px 0px 50px 0px rgba(0, 0, 0, 0.65),
+				0px 0px 100px 25px rgba(0, 0, 0, 0.55),
+				0px 0px 180px 50px rgba(0, 0, 0, 0.45);
 		}
 		50% {
 			box-shadow:
-				0px 0px 0px 1px rgba(165, 165, 165, 0.04),
-				-9px 9px 9px -0.5px rgba(0, 0, 0, 0.04),
-				-18px 18px 18px -1.5px rgba(0, 0, 0, 0.08),
-				-37px 37px 37px -3px rgba(0, 0, 0, 0.16),
-				-75px 75px 75px -6px rgba(0, 0, 0, 0.24),
-				-150px 150px 150px -12px rgba(0, 0, 0, 0.48);
+				0px 0px 40px 0px rgba(0, 0, 0, 0.6),
+				0px 0px 80px 20px rgba(0, 0, 0, 0.5),
+				0px 0px 150px 40px rgba(0, 0, 0, 0.4);
 		}
 		75% {
 			box-shadow:
-				0px 0px 0px 1px rgba(165, 165, 165, 0.04),
-				-11px 7px 9px -0.5px rgba(0, 0, 0, 0.04),
-				-22px 14px 18px -1.5px rgba(0, 0, 0, 0.08),
-				-45px 29px 37px -3px rgba(0, 0, 0, 0.16),
-				-91px 59px 75px -6px rgba(0, 0, 0, 0.24),
-				-182px 118px 150px -12px rgba(0, 0, 0, 0.48);
+				0px 0px 50px 0px rgba(0, 0, 0, 0.65),
+				0px 0px 100px 25px rgba(0, 0, 0, 0.55),
+				0px 0px 180px 50px rgba(0, 0, 0, 0.45);
 		}
 	}
 
